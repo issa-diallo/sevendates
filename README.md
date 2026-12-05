@@ -2,6 +2,12 @@
 
 Landing page interactive en français pour présenter **Seven Dates Original** et prendre contact avec des distributeurs.
 
+## Site public
+
+🔗 https://issa-diallo.github.io/sevendates/
+
+Déploiement automatique via GitHub Actions et GitHub Pages (source : GitHub Actions dans Settings → Pages).
+
 ## Design
 
 Adaptation pour Seven Dates de la direction artistique du template `sprig (1).zip` fourni : canette animée et manipulable, effet liquide/bulles, mini-navigation par scènes et transitions fluides. La canette est une **illustration CSS** (pas un rendu produit officiel). Les parfums fictifs et le panier du template original ne sont pas repris.
